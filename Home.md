@@ -1,6 +1,6 @@
 # GemSeed
 
-## ~ Editör kodunu denediğim Unity case projesi
+## ~ Editör kodunu denediğim Unity projesi
 
 "PlayMode"a geçmeden _FarmGenerator_ ile düzenleme;
 
